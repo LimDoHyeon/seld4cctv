@@ -3,10 +3,10 @@
   <table border="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none; background: transparent;">
       <td align="center" style="border: none; padding: 0 32px;">
-        <strong>Jongmoon Ryu</strong>
+        <strong>Do-Hyeon Lim</strong>
       </td>
       <td align="center" style="border: none; padding: 0 32px;">
-        <strong>Dohyeon Lim</strong>
+        <strong>Jongmoon Ryu</strong>
       </td>
     </tr>
   </table>
